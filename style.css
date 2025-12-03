@@ -1,0 +1,48 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+html{
+  scroll-behavior: smooth;
+}
+
+.main{
+   max-width: 1000px;
+   margin: auto;
+   margin-top: 30px;
+}
+
+h1{
+    padding-left: 220px;
+}
+
+.items{
+    margin-top: 10px;
+    background-color: rgb(253, 248, 248);
+    border: 1px solid gray;
+    border-radius: 5px;
+    position: relative;
+    cursor: pointer;
+}
+
+span{
+    position: absolute;
+    right: 20px;
+}
+
+h3{
+    background-color: aqua;
+    padding: 10px;
+}
+
+.ans{
+    padding: 10px;
+    display: none;
+}
+
+.showAns{
+    display: block;
+}
